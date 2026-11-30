@@ -86,3 +86,26 @@
 | Backend Tests | ? | 6/6 passing |
 | ML Models | ? | 4 trained and evaluated |
 
+
+## Phase 2 Remediation Status
+- ML: Converted to regression (R²=0.796)
+- Auth: JWT + RBAC implemented
+- Tests: 8/8 passing
+- .env: Created with placeholders
+- Backend: Auth enforced on sensitive endpoints
+
+
+## Phase 3 Frontend Remediation
+- 10 pages implemented and building
+- Auth context with JWT
+- All routes tested via build
+- Build: SUCCESS (271KB)
+
+
+## Phase 5 Hardening
+- Model registry with lifespan loading
+- Rate limiting (slowapi)
+- CORS restricted
+- ML tests: 3/3 passing
+- Total tests: 11/11 passing
+

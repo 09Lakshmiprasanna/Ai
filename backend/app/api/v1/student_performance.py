@@ -1,22 +1,51 @@
-from fastapi import APIRouter, Depends
-from app.db.database import get_db
-from sqlalchemy.orm import Session
-from datetime import datetime
-import sys, os, joblib, pandas as pd, numpy as np
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
-from ml.config import MODEL_DIR
+import os
+from datetime import datetime, timezone
+from functools import lru_cache
+from typing import Any
+
+import joblib
+import pandas as pd
+from fastapi import APIRouter, Depends, HTTPException
+
+from app.core.auth import get_current_user
+from app.core.config import resolve_model_dir
 
 router = APIRouter()
 
+
+@lru_cache(maxsize=1)
+def _model():
+    return joblib.load(os.path.join(resolve_model_dir(), "student_random_forest_regressor.joblib"))
+
+
 @router.post("/predict")
-def predict_performance(data: dict, db: Session = Depends(get_db)):
-    model = joblib.load(f"{MODEL_DIR}/student_random_forest_regressor.joblib")
-    X = pd.DataFrame([data])
-    pred = float(model.predict(X)[0])
+def predict_performance(data: dict[str, Any], user=Depends(get_current_user)):
+    """Predict a final grade from study habits using the trained UCI model.
+
+    This is a separate model from the admission predictor. All features required
+    by that model must be supplied; none are invented by the API.
+    """
+    model = _model()
+    try:
+        feature_names = list(model.feature_name())
+    except AttributeError:
+        feature_names = []
+
+    missing = [name for name in feature_names if name not in data or data[name] is None]
+    if missing:
+        raise HTTPException(
+            status_code=422,
+            detail={
+                "message": "This model requires the full UCI student feature set.",
+                "missing_fields": missing,
+            },
+        )
+
+    frame = pd.DataFrame([[data[name] for name in feature_names]], columns=feature_names)
+    grade = float(model.predict(frame)[0])
     return {
-        "predicted_final_grade": round(pred, 2),
-        "pass_probability": "N/A",
-        "model": "random_forest_regressor",
-        "disclaimer": "Estimate based on historical student data. Not a guaranteed outcome.",
-        "timestamp": datetime.utcnow().isoformat(),
+        "predicted_final_grade": round(grade, 2),
+        "model": "student_random_forest_regressor",
+        "disclaimer": "Estimate based on historical student data, not a guaranteed outcome.",
+        "timestamp": datetime.now(timezone.utc).isoformat(),
     }

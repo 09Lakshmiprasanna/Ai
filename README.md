@@ -1,98 +1,62 @@
 # Machine Learning-Driven Academic Admission System with Predictive Student Profiling
 
-## Overview
+An explainable, real-time admission decision-support platform: configurable eligibility, genuine ML predictions with SHAP explanations, predictive student profiles, live dashboards, merit ranking and a human document-review workflow.
 
-An explainable, machine learning-driven academic admission decision-support system with predictive student profiling, analytics dashboards, and reproducible ML experiments.
+## Responsible use
 
-## Problem Statement
+Predictions are advisory estimates from historical data, never guarantees of admission. ML probability is excluded from merit ranking. Final decisions require institutional rules and authorised human review.
 
-Academic admissions involve complex, multi-factor decisions. This system uses machine learning to analyze applicant academic profiles and generate predictive insights to assist admissions personnel — as a decision-support tool, not an autonomous authority.
+## Stack
 
-## Objectives
+FastAPI + SQLAlchemy + SQLite (dev) / PostgreSQL (DSN supported) · scikit-learn / XGBoost / SHAP · React + TypeScript + Vite + Tailwind · native WebSockets.
 
-- Predict historical admission outcomes from applicant academic data
-- Generate predictive student profiles
-- Provide explainable AI insights (SHAP/feature importance)
-- Support data-informed admission analysis
-- Ensure responsible, human-reviewed decision-making
-
-## Technology Stack
-
-| Layer | Technology |
-|-------|-----------|
-| Backend | Python, FastAPI, SQLAlchemy |
-| ML | scikit-learn, XGBoost, pandas, numpy, SHAP |
-| Frontend | React, TypeScript, Vite, Tailwind CSS |
-| Database | SQLite (dev) / PostgreSQL (prod) |
-| Deployment | Docker, Docker Compose |
-
-## Architecture
-
-```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│   Frontend  │────▶│  FastAPI     │────▶│  ML Models  │
-│   (React)   │     │  Backend     │     │  (XGBoost)  │
-└─────────────┘     └──────┬───────┘     └─────────────┘
-                           │
-                           ▼
-                    ┌──────────────┐
-                    │   Database   │
-                    │  (SQLite/PG) │
-                    └──────────────┘
-```
-
-## Datasets
-
-1. **Graduate Admissions** (Kaggle) — Predicts admission probability from GRE, TOEFL, CGPA, etc.
-2. **Student Performance** (UCI) — Predicts academic performance from study habits, demographics.
-
-## ML Models
-
-| Model | Accuracy | F1 | ROC-AUC |
-|-------|----------|-----|---------|
-| XGBoost | 0.8625 | 0.8866 | 0.9078 |
-| Random Forest | 0.8500 | 0.8800 | 0.9161 |
-| Logistic Regression | 0.8375 | 0.8660 | 0.9197 |
-| SVM | 0.8375 | 0.8660 | 0.9250 |
-
-## Installation
+## Quick start
 
 ```bash
-# Backend
-python -m venv venv
-source venv/bin/activate  # or venv\Scripts\activate on Windows
+# install
+python -m venv venv && venv\Scripts\activate   # or source venv/bin/activate
 pip install -r requirements.txt
 
-# Train models
-python -m ml.train
+# seed configurable programmes (idempotent)
+cd backend && python -m scripts.seed
 
-# Run backend
-cd backend && uvicorn app.main:app --reload
+# API
+uvicorn app.main:app --reload --port 8000
 
-# Frontend
+# UI (second terminal)
 cd frontend && npm install && npm run dev
 ```
 
-## Docker
+Register a student account at `POST /api/v1/auth/register` (self-registration is always `student`). Create staff accounts with `python -m scripts.seed --staff` and `ADMIN_USERNAME` / `ADMIN_EMAIL` / `ADMIN_PASSWORD` set in the environment.
+
+API docs: `http://localhost:8000/docs`.
+
+## What is implemented
+
+- Application submission with mandatory-field validation, duplicate prevention and generated IDs (`ADM-<year>-<n>`).
+- Live tracking with nine statuses, history and WebSocket notifications.
+- Eligibility evaluated against configurable per-programme criteria with per-criterion explanations.
+- Real predictions from the trained admission model: probability, category, held-out-RMSE 80% interval, OOD flags and model version.
+- Per-prediction SHAP explanations verified by additivity against the served artifact.
+- Predictive profiles: subject strengths/weaknesses, consistency, cohort percentiles and summary.
+- Eligibility-gated course recommendations using real programme criteria and marks.
+- Staff dashboard with database-backed counts, distributions, department breakdowns and trends.
+- Configurable, auditable merit ranking with explicit tie-breakers (no ML probability).
+- Honest demand forecasting with an explicit insufficient-data verdict.
+- Document upload validation, hash duplicate detection and human verification workflow.
+- JWT auth, role isolation, rate limiting, audit logging and safe error handling.
+
+## Model
+
+The served artifact is `models/reg_linear_regression.joblib` (R² 0.8212, MAE 0.0480), selected from this repository's own evaluation results. It is configurable via `ADMISSION_MODEL`. Artifacts are loaded once per process.
+
+## Tests
 
 ```bash
-docker-compose up --build
+cd backend && pytest -q          # 46 passing
+cd frontend && npm run build     # strict TS + production bundle
 ```
 
-## API Documentation
+## Documentation
 
-Available at `http://localhost:8000/docs` (Swagger UI).
-
-## Testing
-
-```bash
-cd backend && pytest
-```
-
-## Responsible Use
-
-This system is a decision-support tool. Predictions are estimates based on historical data, not guaranteed admission decisions. Human review is required for all consequential decisions. The system does not use sensitive personal characteristics as admission features.
-
-## License
-
-MIT
+See `documentation/UPGRADE/` for architecture, feature matrix, API reference, ML report, migration notes, security audit, test results, limitations and release readiness. Phase-1 findings are in `audit/IMPLEMENTATION_GAP_REPORT.md`.

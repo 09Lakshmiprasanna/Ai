@@ -22,6 +22,10 @@ data/raw/*.txt
 *.db
 *.sqlite
 
+# Uploaded applicant documents (never commit personal files)
+backend/uploads/
+uploads/
+
 # IDE
 .vscode/
 .idea/

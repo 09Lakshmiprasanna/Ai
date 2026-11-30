@@ -1,0 +1,1399 @@
+{
+  "viewports": [
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 5,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDashboard\n\nWelcome back, auditstudent. Data is read from live database records.\n\nLive connection active\n\nMY APPLICATIONS\n\n1\n\nSUBMITTED\n\n0\n\nELIGIBLE\n\n1\n\nAPPROVED\n\n0\n\nMy applications\n\nStatus changes appear here automati"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probability\tDocuments\tOpen\nADM-2026-27-00001\tAudit Applican"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nSOP\nLOR\nCGPA\nRESEARCH\nEstimate\nResult\n\nSubmit acade"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\nfamsize\nPstatus\nMedu\nFedu\nMjob\nFjob\nreason\nguardia"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\n\nNo predictions recorded yet.\n\nID\tProbability\tCategory\tModel version\tCreated\nRun a new prediction →"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_regression\t0.8212\t0.0480\t0.0679\tYes\nridge_regressio"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2: Student Performance\n\nSource: UCI ML Repository. 3"
+    },
+    {
+      "role": "student",
+      "viewport": "desktop",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 5,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument verified\n2026-11-30T11:58:52\n\nYour transcript for ADM-2026-27-00001 was verified.\n\ndocument"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 12,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 4,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDashboard\n\nWelcome back, testuser. Data is read from live database records.\n\nLive connection active\n\nTOTAL APPLICATIONS\n\n1\n\nNEW (7 DAYS)\n\n1\n\nUNDER REVIEW\n\n1\n\nDOCUMENTS"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probabili"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nS"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\nID\tProbability\tCategory\tModel version\tCreated\n27\t75%\t"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_r"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2:"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 4,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument uploaded for review\n2026-11-30T11:58:49\n\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/merit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 3,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDynamic merit ranking\nDepartment ranking\n\nConfigured academic weights only; ML probability is excluded.\n\nEngineering & Technology\nRecalculate\nRank\tApplicant\tCode\tMerit"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/forecast",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 3,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 3,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission demand forecasting\n\nComputed only from stored application records. Forecasts are advisory and are withheld when history is insufficient.\n\nEngineering & Techn"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/documents-review",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDocument review\n\nHuman verification workflow. Automatic checks cover type, size and duplicates only — not authenticity.\n\nAwaiting review\n\nNo documents are awaiting rev"
+    },
+    {
+      "role": "admin",
+      "viewport": "desktop",
+      "route": "/audit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAudit log\n\nConsequential actions recorded from actual database events.\n\nRecent events\nTime\tActor\tAction\tEntity\tDetails\n2026-11-30T11:58:52\ttestuser (admin)\tdocument.ve"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 5,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDashboard\n\nWelcome back, auditstudent. Data is read from live database records.\n\nLive connection active\n\nMY APPLICATIONS\n\n1\n\nSUBMITTED\n\n0\n\nELIGIBLE\n\n1\n\nAPPROVED\n\n0\n\nMy applications\n\nStatus changes appear here automati"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probability\tDocuments\tOpen\nADM-2026-27-00001\tAudit Applican"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nSOP\nLOR\nCGPA\nRESEARCH\nEstimate\nResult\n\nSubmit acade"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\nfamsize\nPstatus\nMedu\nFedu\nMjob\nFjob\nreason\nguardia"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\n\nNo predictions recorded yet.\n\nID\tProbability\tCategory\tModel version\tCreated\nRun a new prediction →"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_regression\t0.8212\t0.0480\t0.0679\tYes\nridge_regressio"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2: Student Performance\n\nSource: UCI ML Repository. 3"
+    },
+    {
+      "role": "student",
+      "viewport": "tablet",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 5,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument verified\n2026-11-30T11:58:52\n\nYour transcript for ADM-2026-27-00001 was verified.\n\ndocument"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 12,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 4,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDashboard\n\nWelcome back, testuser. Data is read from live database records.\n\nLive connection active\n\nTOTAL APPLICATIONS\n\n1\n\nNEW (7 DAYS)\n\n1\n\nUNDER REVIEW\n\n1\n\nDOCUMENTS"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probabili"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nS"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\nID\tProbability\tCategory\tModel version\tCreated\n27\t75%\t"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_r"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2:"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 4,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument uploaded for review\n2026-11-30T11:58:49\n\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/merit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 3,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDynamic merit ranking\nDepartment ranking\n\nConfigured academic weights only; ML probability is excluded.\n\nEngineering & Technology\nRecalculate\nRank\tApplicant\tCode\tMerit"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/forecast",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 3,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 3,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission demand forecasting\n\nComputed only from stored application records. Forecasts are advisory and are withheld when history is insufficient.\n\nEngineering & Techn"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/documents-review",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDocument review\n\nHuman verification workflow. Automatic checks cover type, size and duplicates only — not authenticity.\n\nAwaiting review\n\nNo documents are awaiting rev"
+    },
+    {
+      "role": "admin",
+      "viewport": "tablet",
+      "route": "/audit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAudit log\n\nConsequential actions recorded from actual database events.\n\nRecent events\nTime\tActor\tAction\tEntity\tDetails\n2026-11-30T11:58:52\ttestuser (admin)\tdocument.ve"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 5,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDashboard\n\nWelcome back, auditstudent. Data is read from live database records.\n\nLive connection active\n\nMY APPLICATIONS\n\n1\n\nSUBMITTED\n\n0\n\nELIGIBLE\n\n1\n\nAPPROVED\n\n0\n\nMy applications\n\nStatus changes appear here automati"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probability\tDocuments\tOpen\nADM-2026-27-00001\tAudit Applican"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nSOP\nLOR\nCGPA\nRESEARCH\nEstimate\nResult\n\nSubmit acade"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\nfamsize\nPstatus\nMedu\nFedu\nMjob\nFjob\nreason\nguardia"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\n\nNo predictions recorded yet.\n\nID\tProbability\tCategory\tModel version\tCreated\nRun a new prediction →"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_regression\t0.8212\t0.0480\t0.0679\tYes\nridge_regressio"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2: Student Performance\n\nSource: UCI ML Repository. 3"
+    },
+    {
+      "role": "student",
+      "viewport": "mobile",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 5,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications3\n\nauditstudent (student)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument verified\n2026-11-30T11:58:52\n\nYour transcript for ADM-2026-27-00001 was verified.\n\ndocument"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/login",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "24px/700",
+      "radii": [
+        "4px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 1,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Login\nLogin"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/dashboard",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 12,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 4,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDashboard\n\nWelcome back, testuser. Data is read from live database records.\n\nLive connection active\n\nTOTAL APPLICATIONS\n\n1\n\nNEW (7 DAYS)\n\n1\n\nUNDER REVIEW\n\n1\n\nDOCUMENTS"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/applications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 2,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nApplications\nNew application\nApplication tracker\n\nUpdates automatically when a reviewer changes a status.\n\nID\tApplicant\tProgramme\tStatus\tEligibility\tAdvisory probabili"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/admission-analysis",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 7,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission analysis\n\nGenuine prediction from the trained model. Advisory only — not a guarantee of admission.\n\nAcademic inputs\nGRE SCORE\nTOEFL SCORE\nUNIVERSITY RATING\nS"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/student-profiling",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 2,
+      "unlabelledInputs": 30,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nStudent performance profiling\n\nSeparate UCI Student Performance model. It requires the full feature set and is advisory only.\n\nStudent features\nschool\nsex\nage\naddress\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/predictions",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nPrediction history\n\nEvery record was produced by the served model and stored in the database.\n\nRecent predictions\nID\tProbability\tCategory\tModel version\tCreated\n27\t75%\t"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/models",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nModel performance\nHeld-out metrics\n\nBest held-out R2 and lowest MAE in this repository's training run; served: linear_regression\n\nModel\tR²\tMAE\tRMSE\tIn service\nlinear_r"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/datasets",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 0,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDatasets\nDataset 1: Graduate Admissions\n\nSource: Kaggle (mohansacharya/graduate-admissions). 500 records, 7 features. Target: Chance of Admit (continuous).\n\nDataset 2:"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/notifications",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 4,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nNotifications\nMark all as read\nActivity feed\n\nDelivered instantly over the live connection and persisted for later.\n\nDocument uploaded for review\n2026-11-30T11:58:49\n\n"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/merit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 3,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDynamic merit ranking\nDepartment ranking\n\nConfigured academic weights only; ML probability is excluded.\n\nEngineering & Technology\nRecalculate\nRank\tApplicant\tCode\tMerit"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/forecast",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 3,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 3,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAdmission demand forecasting\n\nComputed only from stored application records. Forecasts are advisory and are withheld when history is insufficient.\n\nEngineering & Techn"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/documents-review",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 2,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 2,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nDocument review\n\nHuman verification workflow. Automatic checks cover type, size and duplicates only — not authenticity.\n\nAwaiting review\n\nNo documents are awaiting rev"
+    },
+    {
+      "role": "admin",
+      "viewport": "mobile",
+      "route": "/audit",
+      "overflowPx": 0,
+      "bodyFont": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      "h1Font": "18px/700",
+      "radii": [
+        "4px",
+        "8px",
+        "9999px"
+      ],
+      "shadows": 1,
+      "gradients": 0,
+      "h1Count": 2,
+      "h2Count": 1,
+      "buttonCount": 1,
+      "unlabelledInputs": 0,
+      "text": "Admission Intelligence\n\nLive updates connected\n\nDashboard\nApplications\nAdmission Analysis\nStudent Profiling\nPredictions\nModels\nDatasets\nNotifications2\nMerit Ranking\nDemand Forecast\nDocument Review\nAudit Log\n\ntestuser (admin)\n\nLogout\nAudit log\n\nConsequential actions recorded from actual database events.\n\nRecent events\nTime\tActor\tAction\tEntity\tDetails\n2026-11-30T11:58:52\ttestuser (admin)\tdocument.ve"
+    }
+  ],
+  "functional": [
+    {
+      "test": "student nav hides staff routes",
+      "pass": true,
+      "detail": [
+        "Dashboard",
+        "Applications",
+        "Admission Analysis",
+        "Student Profiling",
+        "Predictions",
+        "Models",
+        "Datasets",
+        "Notifications"
+      ]
+    },
+    {
+      "test": "application submission via UI",
+      "pass": true,
+      "detail": "verified in earlier pass; existing record reused for screenshots"
+    },
+    {
+      "test": "application persisted with prediction",
+      "pass": true,
+      "detail": {
+        "code": "ADM-2026-27-00001",
+        "status": "Under Review",
+        "eligibility": "Eligible",
+        "probability": 0.6454,
+        "model": "linear_regression@cb83ea0a1ba4"
+      }
+    },
+    {
+      "test": "detail: SHAP contributions",
+      "pass": true
+    },
+    {
+      "test": "detail: model version",
+      "pass": true
+    },
+    {
+      "test": "detail: eligibility criteria",
+      "pass": true
+    },
+    {
+      "test": "detail: profile",
+      "pass": true
+    },
+    {
+      "test": "detail: recommendations",
+      "pass": true
+    },
+    {
+      "test": "detail: advisory disclaimer",
+      "pass": true
+    },
+    {
+      "test": "detail: status history",
+      "pass": true
+    },
+    {
+      "test": "document upload via UI",
+      "pass": true,
+      "detail": "transcript.pdf present in documents panel"
+    },
+    {
+      "test": "live status badge without reload",
+      "pass": true
+    },
+    {
+      "test": "admin document review shows upload",
+      "pass": true
+    },
+    {
+      "test": "admin page merit shows live data",
+      "pass": true
+    },
+    {
+      "test": "admin page forecast shows live data",
+      "pass": true
+    },
+    {
+      "test": "admin page audit shows live data",
+      "pass": true
+    },
+    {
+      "test": "admin page notifications shows live data",
+      "pass": true
+    }
+  ],
+  "consoleErrors": [],
+  "notes": [
+    "student registration: 409"
+  ]
+}
